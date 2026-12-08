@@ -1,0 +1,10 @@
+重新訓練：
+powershell
+
+
+.\.venv\Scripts\python.exe train.py
+重新啟動網頁：
+powershell
+
+
+.\.venv\Scripts\python.exe app.py
