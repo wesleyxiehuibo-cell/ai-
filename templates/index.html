@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>中文情緒分類</title>
+</head>
+<body>
+    <h1>中文情緒分類</h1>
+    <form method="post">
+        <label for="sentence">輸入一句話：</label>
+        <input id="sentence" name="sentence" type="text" value="{{ sentence }}" required>
+        <button type="submit">分析</button>
+    </form>
+    {% if result %}
+        <p>分類結果：{{ result }}</p>
+    {% endif %}
+</body>
+</html>
